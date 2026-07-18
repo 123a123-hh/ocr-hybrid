@@ -1,0 +1,16 @@
+# 核心依赖
+Pillow>=10.0
+PyMuPDF>=1.23
+
+# PP-OCRv6 引擎 (二选一)
+# paddlepaddle==3.2.2
+# paddleocr>=3.7.0
+
+# RapidDoc 引擎 (二选一, CPU 推荐)
+# rapid-doc[cpu]
+
+# 安装方式:
+#   pip install -e .                # 仅核心
+#   pip install -e ".[paddle]"     # PP-OCRv6
+#   pip install -e ".[rapid]"      # RapidDoc (推荐)
+#   pip install -e ".[all]"        # 全部

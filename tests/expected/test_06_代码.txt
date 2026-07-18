@@ -1,0 +1,15 @@
+def calculate_char_match(pred: str, gt: str) -> float:
+    """计算字符级匹配率"""
+    if not gt:
+        return 1.0
+    matches = sum(1 for p, g in zip(pred, gt) if p == g)
+    return matches / len(gt)
+
+def extract_text_from_image(path: str) -> str:
+    # 调用 OCR 引擎
+    result = ocr_engine.recognize(path)
+    return postprocess(result)
+
+if __name__ == '__main__':
+    text = extract_text_from_image("test.png")
+    print(f'识别结果: {text}')

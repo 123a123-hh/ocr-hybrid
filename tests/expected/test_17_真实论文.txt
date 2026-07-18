@@ -1,0 +1,2 @@
+HunyuanOCR-1.5
+Making Lightweight OCR VLMs Faster and Better

@@ -1,0 +1,11 @@
+OCR (Optical Character Recognition) 技术将图片中的文字转换为可编辑文本。
+PP-OCRv6 是百度飞桨推出的新一代 OCR 系统，支持中英文识别。
+该模型在 MLT-2019 数据集上达到了 82.1% 的精度；
+在 ICDAR-2015 数据集上精度为 83.5%。推理速度可达 10ms/张。
+RapidDoc (v0.9.7) 基于 ONNX Runtime，支持表格结构识别 (SLANet)。
+SLANet 在 SciTSR 数据集上达到 98.1% 的表格结构准确率。
+HyOCR-1.5 by Tencent 是一个端到端 OCR VLM，支持 331 种语言。
+传统 OCR 管线包括：文本检测 → 方向分类 → 文字识别。
+端到端 OCR 模型将检测和识别统一在一个网络中进行。
+CPU 推理时，ONNX Runtime 比 PyTorch 快 3-5 倍。
+eval-2025/test_ocr.py:67 行定义了字符级精度计算函数。

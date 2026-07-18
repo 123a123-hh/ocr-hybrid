@@ -1,0 +1,15 @@
+机器学习中的常用公式：
+
+1. 线性回归: y = wx + b
+2. 交叉熵损失: L = -sum(y * log(y_pred))
+3. 梯度下降: theta = theta - alpha * grad(J)
+4. 准确率: Accuracy = (TP + TN) / (TP + TN + FP + FN)
+5. F1 分数: F1 = 2 * P * R / (P + R)
+
+神经网络层定义：
+  Input(784) -> Dense(256, ReLU) -> Dropout(0.5)
+  -> Dense(128, ReLU) -> Dense(10, Softmax)
+
+常量定义:
+  BATCH_SIZE = 32    LEARNING_RATE = 0.001
+  EPOCHS = 50        DROPOUT_RATE = 0.5
